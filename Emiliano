@@ -1,0 +1,196 @@
+index.html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoRaíz | Vermicompostaje Natural</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        background-color: #f2f7f2;
+        color: #2f3e2f;
+    }
+
+    header {
+        background: linear-gradient(135deg, #4CAF50, #2e7d32);
+        color: white;
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    header h1 {
+        font-size: 3rem;
+    }
+
+    header p {
+        margin-top: 10px;
+        font-size: 1.2rem;
+    }
+
+    nav {
+        background-color: #1b5e20;
+        padding: 15px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    section {
+        padding: 60px 10%;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+        color: #1b5e20;
+    }
+
+    .productos {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+    }
+
+    .card {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .card h3 {
+        margin-bottom: 10px;
+        color: #2e7d32;
+    }
+
+    .beneficios ul {
+        list-style: none;
+    }
+
+    .beneficios li {
+        margin-bottom: 10px;
+    }
+
+    .contacto {
+        text-align: center;
+        background-color: #e8f5e9;
+        padding: 40px;
+        border-radius: 20px;
+    }
+
+    footer {
+        background-color: #1b5e20;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+    }
+
+    button {
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 25px;
+        cursor: pointer;
+        margin-top: 15px;
+    }
+
+    button:hover {
+        background-color: #2e7d32;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>EcoRaíz 🌱</h1>
+    <p>Vermicompostaje Natural y Sustentable</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+    <h2>¿Qué es el vermicompostaje?</h2>
+    <p>
+        El vermicompostaje es un proceso biológico natural en el que las lombrices transforman residuos orgánicos en humus de alta calidad. 
+        Este abono mejora la estructura del suelo, aumenta la retención de agua y aporta microorganismos benéficos esenciales para el crecimiento saludable de las plantas.
+    </p>
+</section>
+
+<section id="productos">
+    <h2>Nuestros Productos</h2>
+    <div class="productos">
+        
+        <div class="card">
+            <h3>Humus sólido de lombriz</h3>
+            <p>Abono 100% natural ideal para huertos, macetas y jardines.</p>
+            <p><strong>Presentación:</strong> 1 kg, 5 kg y 10 kg</p>
+            <button>Solicitar Información</button>
+        </div>
+
+        <div class="card">
+            <h3>Lixiviado (Humus líquido)</h3>
+            <p>Fertilizante líquido natural que estimula el crecimiento vegetal.</p>
+            <p><strong>Presentación:</strong> 500 ml y 1 L</p>
+            <button>Solicitar Información</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="beneficios" class="beneficios">
+    <h2>Beneficios</h2>
+    <ul>
+        <li>✔ Reduce residuos orgánicos</li>
+        <li>✔ Producto ecológico y sustentable</li>
+        <li>✔ Mejora la salud del suelo</li>
+        <li>✔ Aumenta la productividad de cultivos</li>
+        <li>✔ Libre de químicos sintéticos</li>
+    </ul>
+</section>
+
+<section id="contacto">
+    <div class="contacto">
+        <h2>Contacto</h2>
+        <p>📧 correo@ejemplo.com</p>
+        <p>📱 WhatsApp: 55-0000-0000</p>
+        <button onclick="alert('Gracias por tu interés 🌿 Te contactaremos pronto.')">
+            Enviar mensaje
+        </button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 EcoRaíz - Cuidando la tierra de forma natural 🌎</p>
+</footer>
+
+</body>
+</html>
